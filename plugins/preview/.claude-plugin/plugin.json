@@ -1,0 +1,7 @@
+{
+  "name": "preview",
+  "version": "1.0.0",
+  "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them.",
+  "author": { "name": "Corbin Sylk", "url": "https://github.com/corbinsylk" },
+  "repository": "https://github.com/corbinsylk/claude-business-skills"
+}

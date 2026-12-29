@@ -1,0 +1,7 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "description": "Turns a bad website into a good one: audit, competitor research, rebuild, final polish and hosting.",
+  "author": { "name": "Corbin Sylk", "url": "https://github.com/corbinsylk" },
+  "repository": "https://github.com/corbinsylk/claude-business-skills"
+}
