@@ -1,6 +1,6 @@
 ---
 name: build
-description: "Turn a bad website into a good one, start to finish: audit the current site, study the top local competitors, rebuild it with the owner's own words and branding, polish it, and put it online. Use when the user types /website:build, gives a website link and wants it redesigned, or asks for a website for a local business."
+description: "Turn a bad website into a good one, start to finish: audit the current site, study the top local competitors, rebuild it with the owner's own words and branding, polish it, and put it online. Use when the user types /website-builder or /website-builder:build, gives a website link and wants it redesigned, or asks for a website for a local business."
 argument-hint: "[website link, or business type and town]"
 ---
 

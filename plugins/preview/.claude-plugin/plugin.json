@@ -1,6 +1,6 @@
 {
   "name": "preview",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them. Free step-by-step guide: https://free.creatorpro.co/?get=preview",
   "author": {
     "name": "Corbin Sylk",

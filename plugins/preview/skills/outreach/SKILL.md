@@ -47,10 +47,13 @@ For each business, in `previews/<slug>/`:
 2. Read `../frontend-design/SKILL.md`, then build one strong page in `previews/<slug>/site/` with the business's own facts from the
    saved page. Fix the problem written down in step 1 first. Never invent a review, a number, a licence or a claim.
 3. Put a slim bar at the top: "Concept made by <user's business>. Not the official website of <business>."
-4. Keep it out of Google: `<meta name="robots" content="noindex, nofollow">` in the page, and copy
+4. Add the takedown notice from the video: choose the takedown date now with the user, at least three days away, fill in the brackets in
+   `${CLAUDE_PLUGIN_ROOT}/scripts/notice.html` with that date and the user's own name and email, and paste it just before `</body>`.
+   The same date goes in the message. If the message goes out later than planned, change the date in both and deploy again.
+5. Keep it out of Google: `<meta name="robots" content="noindex, nofollow">` in the page, and copy
    `${CLAUDE_PLUGIN_ROOT}/scripts/vercel.json` into `site/`.
-5. No form is needed. If you include one, it must not collect anything. Buttons call the business's real number.
-6. Check it on phone and desktop widths, then show the user.
+6. No form is needed. If you include one, it must not collect anything. Buttons call the business's real number.
+7. Check it on phone and desktop widths, and that the notice closes, then show the user.
 
 ## 3. Make the preview link
 
@@ -63,8 +66,8 @@ For each business, in `previews/<slug>/`:
 
 ## 4. Write and send the message
 
-Read `message.md` and fill it in. Keep it to about 100 words, name the one real problem, and choose a takedown date at least three days
-away. Show it to the user and ask for a yes. Then:
+Read `message.md` and fill it in. Keep it to about 100 words, name the one real problem, and use the takedown date already on
+the page. Show it to the user and ask for a yes. Then:
 - **With a browser tool:** open the contact form, fill it in with the user's real details, show them, and send only on their yes.
 - **Without one:** give them the message and the link to the form so they can send it.
 - **No contact form on the site:** give them the message and the business's public email address.
@@ -78,4 +81,4 @@ Then run `leads.mjs sent <slug> <takedown date as YYYY-MM-DD>`.
 3. To take it down, name the exact project and get a yes, then `vercel remove <slug>-concept`. This cannot be undone, but the files
    stay in `previews/<slug>/`. Then run `leads.mjs set <slug> status down`.
 4. Someone who replied gets `replied`, `won` or `no`. When they say yes, give them the price from `me.md`, connect their domain, and remove the
-   concept bar and the noindex settings.
+   concept bar, the takedown notice and the noindex settings.

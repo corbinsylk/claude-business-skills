@@ -9,10 +9,10 @@
   },
   "plugins": [
     {
-      "name": "website",
-      "source": "./plugins/website",
+      "name": "website-builder",
+      "source": "./plugins/website-builder",
       "category": "design",
-      "description": "Turns a bad website into a good one: audit, competitor research, rebuild, final polish and hosting. Start with /website:build. Free step-by-step guide: https://free.creatorpro.co/?get=website"
+      "description": "Turns a bad website into a good one: audit, competitor research, rebuild, final polish and hosting. Start with /website-builder:build. Free step-by-step guide: https://free.creatorpro.co/?get=website"
     },
     {
       "name": "preview",
