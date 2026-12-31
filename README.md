@@ -1,29 +1,26 @@
-# Free Claude plugins for building local business websites
+<div align="center">
 
-| Plugin | Start it with | What it does |
-|---|---|---|
-| **website** | `/website:build` | Audits a website, studies the top local competitors, rebuilds it, polishes it and puts it online |
-| **preview** | `/preview:outreach` | Finds local businesses with outdated websites, builds each one a new version and helps you send it |
+# Website Builder
 
-## Install
+The free Claude plugin that audits a website, studies the top local competitors, rebuilds it, polishes it and puts it online.
 
-You need Claude Code: the Claude desktop app on a paid plan, then the **Code** tab. You also need [Node.js](https://nodejs.org).
+## Start here
 
-Paste these one at a time:
+**The files on this page won't do much without the setup steps.**
+The free guide walks you through all of it: what you need, how to install it, and exactly what to paste into Claude.
 
-```
-/plugin marketplace add corbinsylk/claude-business-skills
-/plugin install website@creatorpro
-/plugin install preview@creatorpro
-```
+<a href="https://free.creatorpro.co/?get=website"><img src="guide-button.svg" alt="Get the free step-by-step guide" width="440"></a>
 
-Then start a new chat.
+**[free.creatorpro.co/?get=website](https://free.creatorpro.co/?get=website)**
 
-## Good to know
+</div>
 
-- **Vercel's free plan is for personal, non-commercial use.** A website for a real business needs its paid plan.
-- The polish step can download a small helper program from Impeccable's GitHub page. Claude asks you first.
-- The outreach plugin asks for your yes before every message. Check the rules on marketing messages in the country you are contacting.
-- Finding businesses on Google Maps works best with the Claude in Chrome extension connected.
+## What's in the guide
 
-Built on open source skills by Nutlope, Corey Haines, Paul Bakaus, Anthropic and Vercel. See [CREDITS.md](CREDITS.md).
+- Everything you need before you start
+- One message to paste that installs the whole plugin
+- What to type to redesign your first website
+- Links to all four skills, if you only want one of them
+- How to put the finished website online
+
+Free to use. Built on open source skills, listed in [CREDITS.md](CREDITS.md).

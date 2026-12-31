@@ -1,11 +1,24 @@
 {
   "name": "creatorpro",
-  "owner": { "name": "Corbin Sylk", "url": "https://github.com/corbinsylk" },
-  "metadata": { "description": "Free Claude plugins for building websites for local businesses." },
+  "owner": {
+    "name": "Corbin Sylk",
+    "url": "https://github.com/corbinsylk"
+  },
+  "metadata": {
+    "description": "Free Claude plugins for building websites for local businesses."
+  },
   "plugins": [
-    { "name": "website", "source": "./plugins/website", "category": "design",
-      "description": "Turns a bad website into a good one: audit, competitor research, rebuild, final polish and hosting. Start with /website:build." },
-    { "name": "preview", "source": "./plugins/preview", "category": "productivity",
-      "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them. Start with /preview:outreach." }
+    {
+      "name": "website",
+      "source": "./plugins/website",
+      "category": "design",
+      "description": "Turns a bad website into a good one: audit, competitor research, rebuild, final polish and hosting. Start with /website:build. Free step-by-step guide: https://free.creatorpro.co/?get=website"
+    },
+    {
+      "name": "preview",
+      "source": "./plugins/preview",
+      "category": "productivity",
+      "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them. Start with /preview:outreach. Free step-by-step guide: https://free.creatorpro.co/?get=preview"
+    }
   ]
 }

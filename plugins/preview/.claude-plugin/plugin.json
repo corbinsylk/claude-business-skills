@@ -1,7 +1,11 @@
 {
   "name": "preview",
-  "version": "1.0.0",
-  "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them.",
-  "author": { "name": "Corbin Sylk", "url": "https://github.com/corbinsylk" },
-  "repository": "https://github.com/corbinsylk/claude-business-skills"
+  "version": "1.0.1",
+  "description": "Finds local businesses with outdated websites, builds each one a new version, and helps you send it to them. Free step-by-step guide: https://free.creatorpro.co/?get=preview",
+  "author": {
+    "name": "Corbin Sylk",
+    "url": "https://github.com/corbinsylk"
+  },
+  "repository": "https://github.com/corbinsylk/cold-email-killer",
+  "homepage": "https://free.creatorpro.co/?get=preview"
 }
